@@ -8,7 +8,7 @@ I turn what I study into tested code: numerical methods, statistical research pi
 
 | Role | When | Where | Fields |
 |---|---|---|---|
-| **Werkstudent** (working student, part-time) | from Feb 2027 | Remote | Python · data & ML · scientific computing · backend (FastAPI) |
+| **Werkstudent** (working student, part-time) | from now | Remote | Python · data & ML · scientific computing · backend (FastAPI) |
 | **Pflichtpraktikum** (mandatory internship, 16 weeks) | from Aug 2027 | Nürnberg area, on-site or hybrid | the same fields, plus embedded C/C++ |
 
 Ideally with the same company: the Werkstudent position can turn into my mandatory internship from Aug 2027.
